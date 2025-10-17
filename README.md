@@ -24,3 +24,8 @@ This project solves real pain points for e-commerce and supply chain teams:
 - `models/` → (Future) ML categorization model
 
 ## ▶️ Next: Data cleaning & standardization
+## 🧹 Phase 2: Data Cleaning Highlights
+- Renamed ambiguous columns (e.g., clarified lead time fields)
+- Standardized to `snake_case` naming convention
+- Added data dictionary for business users
+- Exported clean, analytics-ready CSV
