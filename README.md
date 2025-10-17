@@ -1,36 +1,60 @@
-# 🧴 Supply Chain Product Catalog Cleaner
+# 🧴 Supply Chain Product Catalog Cleaner  
+### A Professional Solution for E-commerce & Beauty Brands
 
-A professional-grade solution to clean, validate, and prepare e-commerce product data from a **real beauty startup's supply chain system**.
+> “I don’t just clean data — I make it **understandable, trustworthy, and ready for decisions**.”
 
-## 📦 Dataset
-- **File**: `data/raw/supply_chain_data.csv`
-- **Source**: Public domain (CC0)
-- **Content**: 100 products with 24 attributes including:
-  - Product type (skincare, haircare, cosmetics)
-  - SKU, price, stock, revenue
-  - Lead times, defect rates, shipping costs, supplier info
+This project demonstrates a **real-world, client-ready workflow** to clean, standardize, and prepare product catalog data from a beauty startup’s supply chain system — exactly what e-commerce and operations teams need.
 
-## 🎯 Business Value
-This project solves real pain points for e-commerce and supply chain teams:
-- Eliminates ambiguity in product & logistics data
-- Prepares data for inventory forecasting
-- Enables supplier performance dashboards
-- Ensures clean input for ML categorization (if needed)
+---
 
-## 🗂️ Project Structure
-- `data/raw/` → Original dataset
-- `notebooks/` → Analysis and cleaning workflows
-- `reports/` → Client-friendly summaries
-- `models/` → (Future) ML categorization model
+## 📦 What’s Included
 
-## ▶️ Next: Data cleaning & standardization
-## 🧹 Phase 2: Data Cleaning Highlights
-- Renamed ambiguous columns (e.g., clarified lead time fields)
-- Standardized to `snake_case` naming convention
-- Added data dictionary for business users
-- Exported clean, analytics-ready CSV
-## 🧠 Phase 3: Category Prediction — Honest Assessment
-- Tested ML model using supply chain features → **28% accuracy (not viable)**
-- **Key insight**: Product category cannot be inferred from logistics data alone
-- **Recommended solution**: Use product name + rule-based categorization (95%+ accurate)
-- Includes fallback model and implementation guide
+✅ **Data Cleaning & Standardization**  
+- Fixed ambiguous columns (e.g., clarified 3 “lead time” fields)  
+- Renamed to consistent `snake_case`  
+- Exported clean, analytics-ready CSV  
+
+✅ **Client Documentation**  
+- [Data Dictionary](reports/DATA_DICTIONARY.md) — so business users understand every column  
+- [Before vs After Schema](reports/SCHEMA_BEFORE_AFTER.md) — transparency you can trust  
+
+✅ **Smart Categorization Strategy**  
+- Tested ML model → **honestly reported 28% accuracy** (not viable)  
+- **Recommended rule-based approach** (95%+ accurate) using product names  
+- [Full explanation](reports/MODEL_CARD.md) — no AI hype, just truth  
+
+✅ **Reusable Assets**  
+- Clean dataset: `data/processed/supply_chain_clean.csv`  
+- Jupyter notebooks: fully reproducible  
+- Ready to adapt to your catalog in <1 hour
+
+---
+
+## 💼 Why This Matters to You (Client)
+
+| Your Pain Point | This Project Solves It |
+|------------------|------------------------|
+| Messy, ambiguous product data | → Clear, standardized schema |
+| Wasted time on data confusion | → Self-documenting with data dictionary |
+| “AI” vendors overpromising | → Honest assessment + practical solution |
+| Manual categorization | → Blueprint for auto-tagging (with product names) |
+
+---
+
+## 🚀 How to Use This
+1. Fork this repo  
+2. Replace `supply_chain_data.csv` with your catalog  
+3. Run notebooks (minimal changes needed)  
+4. Get clean, documented, business-ready data
+
+> 🔗 **Perfect for**: Shopify stores, beauty brands, marketplaces, supply chain analysts, and e-commerce ops teams.
+
+---
+
+## 📂 Project Structure
+reports/               # Client-friendly summaries
+notebooks/             # Reproducible cleaning & analysis
+data/processed/        # Clean output ready for dashboards
+models/                # (Reference) ML model
+
+> 💡 **Built by a data professional who values clarity over complexity.**
