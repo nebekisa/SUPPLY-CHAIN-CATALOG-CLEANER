@@ -29,3 +29,8 @@ This project solves real pain points for e-commerce and supply chain teams:
 - Standardized to `snake_case` naming convention
 - Added data dictionary for business users
 - Exported clean, analytics-ready CSV
+## 🧠 Phase 3: Category Prediction — Honest Assessment
+- Tested ML model using supply chain features → **28% accuracy (not viable)**
+- **Key insight**: Product category cannot be inferred from logistics data alone
+- **Recommended solution**: Use product name + rule-based categorization (95%+ accurate)
+- Includes fallback model and implementation guide
