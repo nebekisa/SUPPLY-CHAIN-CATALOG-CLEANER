@@ -1,0 +1,26 @@
+# 🧴 Supply Chain Product Catalog Cleaner
+
+A professional-grade solution to clean, validate, and prepare e-commerce product data from a **real beauty startup's supply chain system**.
+
+## 📦 Dataset
+- **File**: `data/raw/supply_chain_data.csv`
+- **Source**: Public domain (CC0)
+- **Content**: 100 products with 24 attributes including:
+  - Product type (skincare, haircare, cosmetics)
+  - SKU, price, stock, revenue
+  - Lead times, defect rates, shipping costs, supplier info
+
+## 🎯 Business Value
+This project solves real pain points for e-commerce and supply chain teams:
+- Eliminates ambiguity in product & logistics data
+- Prepares data for inventory forecasting
+- Enables supplier performance dashboards
+- Ensures clean input for ML categorization (if needed)
+
+## 🗂️ Project Structure
+- `data/raw/` → Original dataset
+- `notebooks/` → Analysis and cleaning workflows
+- `reports/` → Client-friendly summaries
+- `models/` → (Future) ML categorization model
+
+## ▶️ Next: Data cleaning & standardization
